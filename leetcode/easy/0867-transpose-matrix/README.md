@@ -43,7 +43,7 @@ Output: [[1,4],[2,5],[3,6]]
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 15.9 MB (beats 62.48%)  
-**Submitted:** 2026-12-01T09:03:45.815Z  
+**Submitted:** 2026-12-01T09:06:49.106Z  
 
 ```c
 #include <stdlib.h>
